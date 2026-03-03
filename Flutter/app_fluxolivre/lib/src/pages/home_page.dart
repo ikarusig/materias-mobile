@@ -32,7 +32,7 @@ class HomePage extends StatelessWidget {
                 )
             ),
             Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
-              ElevatedButton(onPressed: void Hey() => ola, child: Text("ola", style: TextStyle(color: Color(0xFFFFFFFF), fontSize: 60, fontWeight: FontWeight.w500))),
+              ElevatedButton(onPressed: null, child: Text("ola", style: TextStyle(color: Color(0xFFFFFFFF), fontSize: 60, fontWeight: FontWeight.w500))),
               ElevatedButton(onPressed: null, child: Text("mundo", style: TextStyle(color: Color(0xFFFFFFFF), fontSize: 60, fontWeight: FontWeight.w500)))
             ])
             ],
